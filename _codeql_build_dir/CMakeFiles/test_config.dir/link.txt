@@ -1,0 +1,1 @@
+/home/runner/work/feraclawbot/.codeql-scratch/dbs/cpp/working/autobuild/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/test_config.dir/link.d CMakeFiles/test_config.dir/tests/test_config.cpp.o CMakeFiles/test_config.dir/src/config.cpp.o CMakeFiles/test_config.dir/src/utils.cpp.o -o test_config
