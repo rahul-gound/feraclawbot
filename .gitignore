@@ -1,0 +1,33 @@
+# Build artifacts
+build/
+_codeql_build_dir/
+_codeql_detected_source_root
+cmake-build-*/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Binary
+feraclawbot
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compile database
+compile_commands.json
