@@ -1,7 +1,0 @@
-/home/runner/work/feraclawbot/feraclawbot/_codeql_build_dir/CMakeFiles/feraclawbot.dir
-/home/runner/work/feraclawbot/feraclawbot/_codeql_build_dir/CMakeFiles/test_config.dir
-/home/runner/work/feraclawbot/feraclawbot/_codeql_build_dir/CMakeFiles/test_router.dir
-/home/runner/work/feraclawbot/feraclawbot/_codeql_build_dir/CMakeFiles/test_providers.dir
-/home/runner/work/feraclawbot/feraclawbot/_codeql_build_dir/CMakeFiles/test.dir
-/home/runner/work/feraclawbot/feraclawbot/_codeql_build_dir/CMakeFiles/edit_cache.dir
-/home/runner/work/feraclawbot/feraclawbot/_codeql_build_dir/CMakeFiles/rebuild_cache.dir
